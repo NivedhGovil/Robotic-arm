@@ -1,4 +1,4 @@
-# Robotic Arm Project (Master-Follower Teleoperation)
+# Robotic Arm
 
 This is a low-cost, 6-axis twin robotic arm system built with smart servos, controlled via teleoperation. 
 
